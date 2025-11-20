@@ -39,7 +39,10 @@ _(italicized tags are optional)_
                 * **`h`**: Height of the asset in -font.png
                 * ***`font`***: the font type to use, as defined in "shiftfonts" (default: "main")
                 * ***`info`***:
-                    * ***CUSTOM-ATTRIBUTES***: used in hooks? (e.g. `yorigin` in battletoads.json or `x/y/left-arrow` in aitd.json)
+                    * **`x/y`**: Where on -blank.png to begin drawing the text?
+                    * **`height`**: The line height for the text?
+                    * **`text`**: Custom text for the scene
+                    * ***CUSTOM-ATTRIBUTES***: used in hooks? (e.g. `yorigin` in battletoads.json or `left-arrow` in aitd.json)
 * ***`border`***: Used with `dynamic-size` to have an appropriate border no matter the text length.
     * ***`tl`***: top-left
         * ***`x/y/w/h`***: Its attributes on -font.jpg
